@@ -1,7 +1,5 @@
 # Linear Regression + Parallel Normal Equation — NYC Taxi (T9)
 
-**Team Z | Group 1 | Team Leader: Thamer Niati**
-
 ---
 
 ## Project Structure
