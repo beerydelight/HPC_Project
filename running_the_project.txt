@@ -1,0 +1,13 @@
+Prerequists: if Python.h isn't recognized 
+install the python-dev or python-dev-is-python3 or python3-dev package on linux 
+(might be the same for windows i haven't checked)
+
+*/ if the NYC.csv isn't available download it from kaggle and put it inside the utils/data/ folder
+*/b after putting the NYC.csv inside the data forlder launch the "prepare_data.py" to clean and prepare the data
+
+1\- first thing you need to build the linreg module (to use the C coded functions in the epython implementation)
+    1-1 to build you need to change the directory to the utils/bindings/setup.py
+    1-2 run the command python setup.py build_ext --inplace
+    1-3 a "linreg.so" will be created, I advise you to move the file to the "pipeline.py" directory
+            
+1b\ if you want to test the C implementation file run the utils/serial/serial.c
